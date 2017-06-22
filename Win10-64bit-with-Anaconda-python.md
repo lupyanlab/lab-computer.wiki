@@ -1,8 +1,8 @@
-# Installing psychopy on Windows 64-bit with Anaconda python
+# Installing psychopy on Windows 10 64-bit with Anaconda python
 
-This works on Windows 10 64-bit. This installation method uses pygame for playing sound files. pyo is preferred, but it is only available for 32-bit python, and Anaconda does not provide 32-bit python installs. Enthought Canopy does offer 32-bit python installs, but it is no longer maintained, and even then, it can be tricky to install `pyo` for Canopy python because it requires using a one-click installer to install files to the incorrect location and then moving files these files manually so that Canopy python knows where to find them.
+This works on Windows 10 64-bit. This installation method uses pygame for playing sound files. pyo is preferred, but it is only available for 32-bit python.
 
-1. Install Anaconda.
+## 1 Install Anaconda
 
 Download Anaconda python via the .exe installer from the Continuum.io website at <https://www.continuum.io/downloads>. Find the links to install Anaconda for Windows, Python 2 version. On this page we are installing 64-bit python, so select the 64-bit installer for Python 2.
 
@@ -10,7 +10,7 @@ Download Anaconda python via the .exe installer from the Continuum.io website at
 
 After Anaconda is installed, it creates a number of program in the Start menu, one of which is called Anaconda prompt. This opens a terminal session with Anaconda python on the PATH, that is, from this terminal and only this terminal, typing `python` is guaranteed to run the version of python installed by Anaconda. Other terminals you may have access to on your Windows machine may be the PowerShell or Cygwin or Git Bash. These terminals are not guaranteed to be able to find and run your Anaconda python install correctly.
 
-4. Install conda dependencies.
+## 2 Install psychopy dependencies with conda
 
 The command `conda install` is a special way of installing python packages in an Anaconda environment. This is basically an amped up python installer like `pip` that makes it easy to install python packages for scientific computing. The additional option `--channel` as in `conda install --channel conda-forge pyglet` installs the `pyglet` package from an external source of python packages.
 
@@ -21,7 +21,7 @@ conda install numpy scipy matplotlib pandas pyopengl pillow lxml openpyxl xlrd c
 conda install --channel conda-forge pyglet
 ```
 
-6. Install pip dependencies.
+## 3 Install psychopy dependencies with pip
 
 Some packages that are required for `psychopy` are not available to install via the `conda install` command, and must be installed via `pip`. Luckily `pip` and `conda` work well together, and `pip` will install the packages to the right place: the active Anaconda environment named "psychopy" that you created and activated in Steps 2 and 3.
 
@@ -29,7 +29,7 @@ Some packages that are required for `psychopy` are not available to install via 
 pip install moviepy pyosf python-bidi psychopy_ext
 ```
 
-7. Install psychopy with pip.
+## 4 Install psychopy
 
 Now that the requirements for a basic `psychopy` experiment have been installed, you can install `psychopy`, which we will install with `pip` because it is one of those packages that isn't available to install via `conda install` or any channels.
 
@@ -39,7 +39,7 @@ Now that the requirements for a basic `psychopy` experiment have been installed,
 pip install psychopy
 ```
 
-8. Test it out
+## 5 Test it out
 
 Now you should be able to run a basic `psychopy` experiment. If you've cloned the "lupyanlab/lab-computer" repo, navigate to the "psychopy-tests/" directory and run the following demo.
 
