@@ -1,5 +1,3 @@
-# Installing psychopy on Windows 10 64-bit with Anaconda python
-
 This works on Windows 10 64-bit. This installation method uses `pygame` for playing sound files. `pyo` is preferred, but it is only available for 32-bit python.
 
 ## Overview
