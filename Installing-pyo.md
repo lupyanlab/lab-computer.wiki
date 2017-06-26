@@ -1,5 +1,3 @@
-# Installing pyo
-
 `pyo` is a slightly better audio library than `pygame`, but it can only be installed for 32-bit python on Windows. To install `pyo` for 32-bit python on Windows, download the correct .exe installer from here: <http://ajaxsoundstudio.com/software/pyo/>. When you run the installer, you can select the python installation you want to be able to use `pyo`.
 
 Installing `pyo` on macOS is a bit more difficult. Here's how to do it. Ideally, it would be possible to install pyo from a .dmg file from here: <http://ajaxsoundstudio.com/software/pyo/>. Unfortunately, this installs `pyo` for a Framework build of python. That is, the installer creates folders at "/Library/Frameworks/Python.framework" even if no Framework build of python is installed, and therefore it doesn't work out of the box for a version of python installed with Homebrew, Anaconda, or Enthought Canopy.
