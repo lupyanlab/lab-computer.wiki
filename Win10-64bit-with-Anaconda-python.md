@@ -1,12 +1,23 @@
 # Installing psychopy on Windows 10 64-bit with Anaconda python
 
-This works on Windows 10 64-bit. This installation method uses pygame for playing sound files. pyo is preferred, but it is only available for 32-bit python.
+This works on Windows 10 64-bit. This installation method uses `pygame` for playing sound files. `pyo` is preferred, but it is only available for 32-bit python.
+
+## Overview
+
+After installing Anaconda, open the Anaconda Prompt, and run the following commands to install `psychopy` and its dependencies:
+
+```bash
+conda install numpy scipy matplotlib pandas pyopengl pillow lxml openpyxl \
+              xlrd configobj pyyaml gevent greenlet msgpack-python psutil \
+              pytables requests seaborn
+conda install --channel conda-forge pyglet
+conda install --channel cogsci pygame  # use pygame for audio
+pip install moviepy pyosf python-bidi psychopy_ext psychopy
+```
 
 ## 1 Install Anaconda
 
 Download Anaconda python via the .exe installer from the Continuum.io website at <https://www.continuum.io/downloads>. Find the links to install Anaconda for Windows, Python 2 version. On this page we are installing 64-bit python, so select the 64-bit installer for Python 2.
-
-**Before you run the .exe installer** you should decide how you want to run your `psychopy` experiments. Do you want to be able to double click a python file, e.g., "my_experiment.py", and run the experiment, or will you be running these experiments interactively, e.g., running `python my_experiment.py` from a terminal. If you want to run `psychopy` experiments by double clicking, you need to check **Add Anaconda python to your PATH environment variable**, which is not a default setting. The reason this is not a default setting is that it has possible side effects on Windows. The safer way is to run `psychopy` experiments from the Anaconda prompt (a program installed with Anaconda described in the next paragraph), without modifying your PATH environment variable. For lab computers whose sole purpose is running `psychopy` experiments, we can take the chance.
 
 After Anaconda is installed, it creates a number of program in the Start menu, one of which is called Anaconda prompt. This opens a terminal session with Anaconda python on the PATH, that is, from this terminal and only this terminal, typing `python` is guaranteed to run the version of python installed by Anaconda. Other terminals you may have access to on your Windows machine may be the PowerShell or Cygwin or Git Bash. These terminals are not guaranteed to be able to find and run your Anaconda python install correctly.
 
