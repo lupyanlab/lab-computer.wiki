@@ -7,7 +7,7 @@ After installing Anaconda, open the Anaconda Prompt, and run the following comma
 ```bash
 (root) $ conda create -n psychopy python=2
 (root) $ source activate psychopy
-(psychopy) $ conda install numpy scipy matplotlib pandas pyopengl pillow \
+(psychopy) $ conda install numpy scipy matplotlib pandas pyopengl pillow wxpython \
                            lxml openpyxl xlrd configobj pyyaml gevent greenlet \
                            msgpack-python psutil pytables requests seaborn
 (psychopy) $ conda install --channel conda-forge pyglet
