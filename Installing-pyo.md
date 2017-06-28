@@ -2,7 +2,7 @@
 
 Installing `pyo` on macOS is a bit more difficult. Here's how to do it. Ideally, it would be possible to install pyo from a .dmg file from here: <http://ajaxsoundstudio.com/software/pyo/>. Unfortunately, this installs `pyo` for a Framework build of python. That is, the installer creates folders at "/Library/Frameworks/Python.framework" even if no Framework build of python is installed, and therefore it doesn't work out of the box for a version of python installed with Homebrew, Anaconda, or Enthought Canopy.
 
-You can still use the .dmg installer, but you have to manually move the `pyo` files from "/Library/Frameworks/Python.framework" to your Anaconda python at "~/anaconda3/". Specifically you have to move the following files.
+You can still use the .dmg installer, but you have to manually move the `pyo` files from "/Library/Frameworks/Python.framework" to your Anaconda python at "/usr/local/anaconda3/". Specifically you have to move the following files.
 
 - \_pyo.so
 - \_pyo64.so
