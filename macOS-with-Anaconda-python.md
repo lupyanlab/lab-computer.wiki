@@ -20,13 +20,13 @@ After installing Anaconda, open the Anaconda Prompt, and run the following comma
 I recommend installing Anaconda python with Homebrew.
 
 ```bash
-brew install anaconda
+brew cask install anaconda
 ```
 
-This will install Anaconda in your home directory, e.g., "~/anaconda3". To use it, open up Terminal and activate it.
+This will install Anaconda in "/usr/local/anaconda3/". To use it, open up Terminal and activate it.
 
 ```bash
-source ~/anaconda3/bin/activate
+source /usr/local/anaconda3/bin/activate
 (root) $
 ```
 
