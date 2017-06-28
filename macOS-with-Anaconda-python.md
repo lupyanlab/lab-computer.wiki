@@ -1,6 +1,4 @@
-# Installing psychopy on macOS Sierra with Anaconda python in a virtual environment
-
-## Overview
+# Overview
 
 After installing Anaconda, open the Anaconda Prompt, and run the following commands to install `psychopy` and its dependencies in a virtualenv named "psychopy":
 
