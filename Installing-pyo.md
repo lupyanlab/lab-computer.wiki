@@ -1,8 +1,12 @@
-`pyo` is a slightly better audio library than `pygame`, but it can only be installed for 32-bit python on Windows. To install `pyo` for 32-bit python on Windows, download the correct .exe installer from here: <http://ajaxsoundstudio.com/software/pyo/>. When you run the installer, you can select the python installation you want to be able to use `pyo`.
+# Installing `pyo` on Windows
+
+`pyo` can only be installed for 32-bit python on Windows. To install `pyo` for 32-bit python on Windows, download the correct .exe installer from here: <http://ajaxsoundstudio.com/software/pyo/>. When you run the installer, you can select the python installation you want to be able to use `pyo`.
+
+# Installing `pyo` on macOS
 
 Installing `pyo` on macOS is a bit more difficult. Here's how to do it. Ideally, it would be possible to install pyo from a .dmg file from here: <http://ajaxsoundstudio.com/software/pyo/>. Unfortunately, this installs `pyo` for a Framework build of python. That is, the installer creates folders at "/Library/Frameworks/Python.framework" even if no Framework build of python is installed, and therefore it doesn't work out of the box for a version of python installed with Homebrew, Anaconda, or Enthought Canopy.
 
-You can still use the .dmg installer, but you have to manually move the `pyo` files from "/Library/Frameworks/Python.framework" to your Anaconda python at "/usr/local/anaconda3/". Specifically you have to move the following files.
+You can still use the .dmg installer, but you have to manually move the `pyo` files from "/Library/Frameworks/Python.framework" to your Anaconda python (e.g., at "/usr/local/anaconda3/"). Specifically you have to move the following files.
 
 - \_pyo.so
 - \_pyo64.so
@@ -23,7 +27,7 @@ In addition to creating and compiling these files, the .dmg installer also creat
 
 It puts these libraries in your "/usr/local/lib" directory.
 
-If you use Homebrew, this is a problem, as `pyo` has now put things into folders managed by Homebrew that were not installed by Homebrew, and it might break other stuff.
+If you use Homebrew, this is a problem, as `pyo` has now put things into folders managed by Homebrew that were not installed by Homebrew, and it might break other stuff. If you don't use Homebrew or some other system for managing what's in your /usr/local/lib, you may at some point install something that breaks `pyo`.
 
 To compile `pyo` from source, you first have to install the .dylibs with Homebrew, and then install `pyo` from github.
 

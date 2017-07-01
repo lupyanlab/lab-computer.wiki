@@ -1,4 +1,4 @@
-# Welcome to the wiki for setting up a Lupyan Lab computer for `psychopy` experiments!
+# Welcome to the wiki for setting up a computer for `psychopy` experiments!
 
 If you are reading this page, it's likely you want to install the `psychopy` python package for running cognitive psychology experiments on your computer. `psychopy` has standalone installations available here: <http://psychopy.org/installation.html>; maybe you want to try that method first? If that method doesn't work for you, this wiki is for you.
 
