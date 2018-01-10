@@ -7,9 +7,9 @@ After installing Anaconda, open the command line with Anaconda python on your PA
 ```bash
 (root) $ conda create -n psychopy python=2
 (root) $ source activate psychopy
-(psychopy) $ conda install numpy scipy matplotlib pandas pyopengl wxpython lxml openpyxl xlrd configobj pyyaml gevent pillow greenlet msgpack-python psutil pytables requests seaborn
+(psychopy) $ conda install numpy scipy matplotlib pandas pyopengl wxpython lxml openpyxl xlrd configobj pyyaml gevent pillow greenlet msgpack-python psutil pytables requests seaborn future
 (psychopy) $ conda install --channel conda-forge pyglet
-(psychopy) $ pip install moviepy pyosf python-bidi psychopy_ext psychopy
+(psychopy) $ pip install moviepy pyosf python-bidi psychopy_ext psychopy json_tricks
 (psychopy) $ conda install --channel cogsci pygame
 ```
 
