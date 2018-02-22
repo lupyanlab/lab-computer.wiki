@@ -32,13 +32,13 @@ If you use Homebrew, this is a problem, as `pyo` has now put things into folders
 To compile `pyo` from source, you first have to install the .dylibs with Homebrew, and then install `pyo` from github.
 
 ```bash
-brew install liblo libsndfile portaudio portmidi --universal
+brew install liblo libsndfile portaudio portmidi
 ```
 
 Then you can install `pyo` from git.
 
 ```bash
-(psychopy) $ pip install \
+pip install \
   --install-option="--use-coreaudio" \
   --install-option "--use-double" \
   git+git://github.com/belangeo/pyo.git
