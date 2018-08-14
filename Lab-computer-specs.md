@@ -1,0 +1,5 @@
+- 100 GB storage
+- 8 GB RAM
+- 3.2 GHz 64-bit processor
+- NVIDIA GeForce GTX 750Ti graphics card
+- ViewSonic VX2268wm monitor (1680x1050 display at 120Hz)
