@@ -4,8 +4,8 @@ Lab documentation on using Sona.
 
 ## Adding RAs as researchers
 
-![](../img/adding-ras-as-researchers.png)
+![](https://github.com/lupyanlab/lab-computer/blob/master/img/adding-ras-as-researchers.png)
 
 ## Showing researchers at timeslot level
 
-![](../img/researchers-at-timeslot-level.png)
+![](https://github.com/lupyanlab/lab-computer/blob/master/img/researchers-at-timeslot-level.png)
