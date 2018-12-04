@@ -15,6 +15,8 @@ git commit -m "First version of the experiment"
 - Click the "+" to create a new repository.
 - Set the owner to "lupyanlab" and give it a name.
 
+*Note:* Don't check the box for Initializing the repo with a README if you already created the repo on your local computer.
+
 3. Point your local git repo to the GitHub endpoint
 
 ```bash
